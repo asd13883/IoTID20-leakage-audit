@@ -1,0 +1,558 @@
+{
+ "representations": {
+  "full": {
+   "feature_set": "full",
+   "keep_conflicts": false,
+   "raw_rows": 625783,
+   "after_exact_dedup": 461696,
+   "dedup_columns": 79,
+   "after_feature_label_dedup": 261543,
+   "conflicting_rows": 238,
+   "conflicting_vectors": 114,
+   "conflicting_rows_by_class": {
+    "MITM ARP Spoofing": 109,
+    "Scan": 74,
+    "Mirai": 51,
+    "Normal": 4
+   },
+   "after_dedup_by_class": {
+    "Mirai": 143333,
+    "DoS": 59362,
+    "Normal": 27530,
+    "Scan": 16274,
+    "MITM ARP Spoofing": 15044
+   },
+   "exact_dedup_by_class": {
+    "Mirai": 281102,
+    "DoS": 59390,
+    "Scan": 56744,
+    "Normal": 38598,
+    "MITM ARP Spoofing": 25862
+   },
+   "final_rows": 261305,
+   "final_by_class": {
+    "Mirai": 143282,
+    "DoS": 59362,
+    "Normal": 27526,
+    "Scan": 16200,
+    "MITM ARP Spoofing": 14935
+   }
+  },
+  "no_ports": {
+   "feature_set": "no_ports",
+   "keep_conflicts": false,
+   "raw_rows": 625783,
+   "after_exact_dedup": 461696,
+   "dedup_columns": 77,
+   "after_feature_label_dedup": 164512,
+   "conflicting_rows": 14668,
+   "conflicting_vectors": 6118,
+   "conflicting_rows_by_class": {
+    "Mirai": 5499,
+    "Scan": 4073,
+    "MITM ARP Spoofing": 3959,
+    "Normal": 1124,
+    "DoS": 13
+   },
+   "after_dedup_by_class": {
+    "Mirai": 95834,
+    "Normal": 26807,
+    "DoS": 20192,
+    "Scan": 11492,
+    "MITM ARP Spoofing": 10187
+   },
+   "exact_dedup_by_class": {
+    "Mirai": 281102,
+    "DoS": 59390,
+    "Scan": 56744,
+    "Normal": 38598,
+    "MITM ARP Spoofing": 25862
+   },
+   "final_rows": 149844,
+   "final_by_class": {
+    "Mirai": 90335,
+    "Normal": 25683,
+    "DoS": 20179,
+    "Scan": 7419,
+    "MITM ARP Spoofing": 6228
+   }
+  },
+  "no_src": {
+   "feature_set": "no_src",
+   "keep_conflicts": false,
+   "raw_rows": 625783,
+   "after_exact_dedup": 461696,
+   "dedup_columns": 78,
+   "after_feature_label_dedup": 169467,
+   "conflicting_rows": 11562,
+   "conflicting_vectors": 4850,
+   "conflicting_rows_by_class": {
+    "Mirai": 4395,
+    "MITM ARP Spoofing": 3811,
+    "Scan": 2953,
+    "Normal": 394,
+    "DoS": 9
+   },
+   "after_dedup_by_class": {
+    "Mirai": 98982,
+    "Normal": 27181,
+    "DoS": 20192,
+    "Scan": 12726,
+    "MITM ARP Spoofing": 10386
+   },
+   "exact_dedup_by_class": {
+    "Mirai": 281102,
+    "DoS": 59390,
+    "Scan": 56744,
+    "Normal": 38598,
+    "MITM ARP Spoofing": 25862
+   },
+   "final_rows": 157905,
+   "final_by_class": {
+    "Mirai": 94587,
+    "Normal": 26787,
+    "DoS": 20183,
+    "Scan": 9773,
+    "MITM ARP Spoofing": 6575
+   }
+  },
+  "no_dst": {
+   "feature_set": "no_dst",
+   "keep_conflicts": false,
+   "raw_rows": 625783,
+   "after_exact_dedup": 461696,
+   "dedup_columns": 78,
+   "after_feature_label_dedup": 258899,
+   "conflicting_rows": 3111,
+   "conflicting_vectors": 1309,
+   "conflicting_rows_by_class": {
+    "Scan": 1094,
+    "Mirai": 1085,
+    "Normal": 730,
+    "MITM ARP Spoofing": 198,
+    "DoS": 4
+   },
+   "after_dedup_by_class": {
+    "Mirai": 142338,
+    "DoS": 59362,
+    "Normal": 27157,
+    "Scan": 15139,
+    "MITM ARP Spoofing": 14903
+   },
+   "exact_dedup_by_class": {
+    "Mirai": 281102,
+    "DoS": 59390,
+    "Scan": 56744,
+    "Normal": 38598,
+    "MITM ARP Spoofing": 25862
+   },
+   "final_rows": 255788,
+   "final_by_class": {
+    "Mirai": 141253,
+    "DoS": 59358,
+    "Normal": 26427,
+    "MITM ARP Spoofing": 14705,
+    "Scan": 14045
+   }
+  }
+ },
+ "published_arm_collisions": {
+  "no_ports": {
+   "rows_duplicate_in_representation": 105412,
+   "rows_in_label_conflicting_vectors": 34284,
+   "conflicting_vectors": 6005,
+   "per_seed": {
+    "1": {
+     "test_rows_with_train_copy": 0.4772680885804674,
+     "by_class": {
+      "DoS": 0.7929020664869721,
+      "MITM ARP Spoofing": 0.5732142857142857,
+      "Mirai": 0.4107383799376541,
+      "Normal": 0.06829740857350448,
+      "Scan": 0.5156378600823045
+     }
+    },
+    "2": {
+     "test_rows_with_train_copy": 0.47594142259414224,
+     "by_class": {
+      "DoS": 0.7896687254351488,
+      "MITM ARP Spoofing": 0.5522321428571428,
+      "Mirai": 0.41005955704448166,
+      "Normal": 0.06708646161298135,
+      "Scan": 0.5333333333333333
+     }
+    },
+    "3": {
+     "test_rows_with_train_copy": 0.475150525563833,
+     "by_class": {
+      "DoS": 0.7823694553621561,
+      "MITM ARP Spoofing": 0.5790178571428571,
+      "Mirai": 0.40680253117439047,
+      "Normal": 0.07265681763138775,
+      "Scan": 0.5419753086419753
+     }
+    },
+    "4": {
+     "test_rows_with_train_copy": 0.4720634758648842,
+     "by_class": {
+      "DoS": 0.7896687254351488,
+      "MITM ARP Spoofing": 0.5776785714285714,
+      "Mirai": 0.4006141820212172,
+      "Normal": 0.06684427222087673,
+      "Scan": 0.531275720164609
+     }
+    },
+    "5": {
+     "test_rows_with_train_copy": 0.475303602408409,
+     "by_class": {
+      "DoS": 0.784366576819407,
+      "MITM ARP Spoofing": 0.5741071428571428,
+      "Mirai": 0.410319638952217,
+      "Normal": 0.06393799951562122,
+      "Scan": 0.525514403292181
+     }
+    }
+   }
+  },
+  "no_src": {
+   "rows_duplicate_in_representation": 98619,
+   "rows_in_label_conflicting_vectors": 29063,
+   "conflicting_vectors": 4737,
+   "per_seed": {
+    "1": {
+     "test_rows_with_train_copy": 0.44672925808756,
+     "by_class": {
+      "DoS": 0.7929020664869721,
+      "MITM ARP Spoofing": 0.5477678571428571,
+      "Mirai": 0.380961243195459,
+      "Normal": 0.028336158876241222,
+      "Scan": 0.37777777777777777
+     }
+    },
+    "2": {
+     "test_rows_with_train_copy": 0.4457342585978161,
+     "by_class": {
+      "DoS": 0.7895564289724873,
+      "MITM ARP Spoofing": 0.5325892857142858,
+      "Mirai": 0.38023450586264657,
+      "Normal": 0.027367401307822718,
+      "Scan": 0.3958847736625514
+     }
+    },
+    "3": {
+     "test_rows_with_train_copy": 0.4432340034697418,
+     "by_class": {
+      "DoS": 0.7823694553621561,
+      "MITM ARP Spoofing": 0.5526785714285715,
+      "Mirai": 0.3761864879955332,
+      "Normal": 0.03366432550254299,
+      "Scan": 0.388477366255144
+     }
+    },
+    "4": {
+     "test_rows_with_train_copy": 0.44172874783141136,
+     "by_class": {
+      "DoS": 0.7896687254351488,
+      "MITM ARP Spoofing": 0.5513392857142857,
+      "Mirai": 0.3710217755443886,
+      "Normal": 0.029789295228868976,
+      "Scan": 0.39094650205761317
+     }
+    },
+    "5": {
+     "test_rows_with_train_copy": 0.4451219512195122,
+     "by_class": {
+      "DoS": 0.7842542677448338,
+      "MITM ARP Spoofing": 0.5473214285714286,
+      "Mirai": 0.38170567161401386,
+      "Normal": 0.02760959069992734,
+      "Scan": 0.3786008230452675
+     }
+    }
+   }
+  },
+  "no_dst": {
+   "rows_duplicate_in_representation": 4322,
+   "rows_in_label_conflicting_vectors": 4624,
+   "conflicting_vectors": 1195,
+   "per_seed": {
+    "1": {
+     "test_rows_with_train_copy": 0.02033370752117563,
+     "by_class": {
+      "DoS": 0.0,
+      "MITM ARP Spoofing": 0.01607142857142857,
+      "Mirai": 0.014097613176383009,
+      "Normal": 0.03947687091305401,
+      "Scan": 0.12139917695473251
+     }
+    },
+    "2": {
+     "test_rows_with_train_copy": 0.02097152770690887,
+     "by_class": {
+      "DoS": 0.00011229646266142616,
+      "MITM ARP Spoofing": 0.011607142857142858,
+      "Mirai": 0.014935790061418201,
+      "Normal": 0.03947687091305401,
+      "Scan": 0.1279835390946502
+     }
+    },
+    "3": {
+     "test_rows_with_train_copy": 0.02245127053780998,
+     "by_class": {
+      "DoS": 0.0,
+      "MITM ARP Spoofing": 0.01830357142857143,
+      "Mirai": 0.015773310999441653,
+      "Normal": 0.03875030273674013,
+      "Scan": 0.13991769547325103
+     }
+    },
+    "4": {
+     "test_rows_with_train_copy": 0.020665374017756914,
+     "by_class": {
+      "DoS": 0.0,
+      "MITM ARP Spoofing": 0.019642857142857142,
+      "Mirai": 0.014191327005397358,
+      "Normal": 0.03705497699200775,
+      "Scan": 0.12674897119341563
+     }
+    },
+    "5": {
+     "test_rows_with_train_copy": 0.02081845086233289,
+     "by_class": {
+      "DoS": 0.00011230907457322552,
+      "MITM ARP Spoofing": 0.01830357142857143,
+      "Mirai": 0.014237193504862048,
+      "Normal": 0.03632840881569387,
+      "Scan": 0.1308641975308642
+     }
+    }
+   }
+  }
+ },
+ "fold_diagnostics": {
+  "sklearn": {
+   "1": {
+    "train": [
+     59107,
+     12529,
+     63220,
+     26122,
+     14632
+    ],
+    "val": [
+     150,
+     1199,
+     39795,
+     1178,
+     887
+    ],
+    "test": [
+     105,
+     1207,
+     40267,
+     226,
+     681
+    ],
+    "test_indices_hash": 891721273863
+   },
+   "2": {
+    "train": [
+     59107,
+     12529,
+     63220,
+     26122,
+     14632
+    ],
+    "val": [
+     150,
+     1199,
+     39795,
+     1178,
+     887
+    ],
+    "test": [
+     105,
+     1207,
+     40267,
+     226,
+     681
+    ],
+    "test_indices_hash": 891721273863
+   }
+  },
+  "balanced": {
+   "0": {
+    "test": [
+     8480,
+     1283,
+     9092,
+     331,
+     929
+    ],
+    "val": [
+     8480,
+     1283,
+     40267,
+     331,
+     928
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 0.9999502858563262,
+     "test_flows_both_ips_seen_in_train": 0.09221973651503852,
+     "test_ips": 8436,
+     "test_ips_seen_in_train": 31
+    }
+   },
+   "1": {
+    "test": [
+     8480,
+     1283,
+     40267,
+     331,
+     928
+    ],
+    "val": [
+     8481,
+     4635,
+     39788,
+     1626,
+     1514
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 0.9998050264189202,
+     "test_flows_both_ips_seen_in_train": 0.026379925520092027,
+     "test_ips": 8389,
+     "test_ips_seen_in_train": 22
+    }
+   },
+   "2": {
+    "test": [
+     8481,
+     4635,
+     39788,
+     1626,
+     1514
+    ],
+    "val": [
+     8480,
+     1283,
+     9092,
+     1298,
+     929
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 0.9998394118906574,
+     "test_flows_both_ips_seen_in_train": 0.740097066590536,
+     "test_ips": 8341,
+     "test_ips_seen_in_train": 16
+    }
+   },
+   "3": {
+    "test": [
+     8480,
+     1283,
+     9092,
+     1298,
+     929
+    ],
+    "val": [
+     8480,
+     3887,
+     26861,
+     23272,
+     10042
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 0.9999051323403851,
+     "test_flows_both_ips_seen_in_train": 0.16089555070676406,
+     "test_ips": 8398,
+     "test_ips_seen_in_train": 40
+    }
+   },
+   "4": {
+    "test": [
+     8480,
+     3887,
+     26861,
+     23272,
+     10042
+    ],
+    "val": [
+     8480,
+     1282,
+     9091,
+     330,
+     929
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 1.0,
+     "test_flows_both_ips_seen_in_train": 0.8906564472994954,
+     "test_ips": 7938,
+     "test_ips_seen_in_train": 6
+    }
+   },
+   "5": {
+    "test": [
+     8480,
+     1282,
+     9091,
+     330,
+     929
+    ],
+    "val": [
+     8481,
+     1282,
+     9091,
+     338,
+     929
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 0.9997016706443914,
+     "test_flows_both_ips_seen_in_train": 0.3071300715990454,
+     "test_ips": 8437,
+     "test_ips_seen_in_train": 30
+    }
+   },
+   "6": {
+    "test": [
+     8481,
+     1282,
+     9091,
+     338,
+     929
+    ],
+    "val": [
+     8480,
+     1283,
+     9092,
+     331,
+     929
+    ],
+    "ip": {
+     "test_flows_any_ip_seen_in_train": 0.9964216490234084,
+     "test_flows_both_ips_seen_in_train": 0.07340589433924755,
+     "test_ips": 8460,
+     "test_ips_seen_in_train": 33
+    }
+   }
+  }
+ },
+ "ip_graph": {
+  "n_ips": 58276,
+  "n_components": 12,
+  "largest_component_flow_share": 0.9994986701364306,
+  "largest_component_ips": 58241,
+  "top10_ip_flow_counts": {
+   "192.168.0.13": 152851,
+   "192.168.0.24": 91910,
+   "210.89.164.90": 79810,
+   "192.168.0.16": 67526,
+   "192.168.0.23": 9027,
+   "104.74.213.186": 5676,
+   "182.162.108.112": 4635,
+   "223.39.123.191": 3365,
+   "192.168.0.14": 2823,
+   "192.168.0.1": 2818
+  }
+ }
+}
