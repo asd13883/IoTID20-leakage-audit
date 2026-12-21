@@ -1,4 +1,4 @@
-# Supplementary material: How Much IoTID20 Accuracy Survives a Leakage Audit?
+# Supplementary material: Evaluating the Evaluation in IoT Intrusion Detection: A Forensic Audit of Leakage, Shortcuts, and Generalization Collapse on IoTID20
 
 Code and result files for the leakage-audited evaluation of five-class intrusion detection on the complete
 IoTID20 release (625,783 flows). Every number in the manuscript's tables can be traced to a file in `results/`.
@@ -66,7 +66,7 @@ sets; `frozen` / `select` are the frozen and per-run selection regimes.
 
 The predicted validation and test probabilities and the row indices of every partition (`idx_val`, `idx_test`)
 are stored in `.npz` files (about 700 MB in total) and are released in the Zenodo archive of this study
-[DOI to be added], together with this folder. They are needed only for `merge_main_runs.py`, the bootstrap
+(https://doi.org/10.5281/zenodo.25475488), together with this folder. They are needed only for `merge_main_runs.py`, the bootstrap
 analyses and for evaluating new models on identical partitions.
 
 ## License
