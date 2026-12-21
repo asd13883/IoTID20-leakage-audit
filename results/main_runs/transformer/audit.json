@@ -1,0 +1,15 @@
+{
+ "raw_rows": 625783,
+ "raw_columns": 86,
+ "after_exact_dedup": 461696,
+ "after_feature_label_dedup": 261543,
+ "conflicting_label_rows_removed": 238,
+ "final_rows": 261305,
+ "class_counts": {
+  "Mirai": 143282,
+  "DoS": 59362,
+  "Normal": 27526,
+  "Scan": 16200,
+  "MITM ARP Spoofing": 14935
+ }
+}
